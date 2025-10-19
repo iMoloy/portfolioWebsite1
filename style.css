@@ -1,0 +1,198 @@
+
+* {
+  margin: 0;
+}
+
+body {
+  font-family: poppins;
+}
+
+.main-container {
+  display: flex;
+  width: 720px;
+}
+
+/* menu */
+.flex-container {
+  display: flex;
+  width: 100%;
+  height: 65px;
+  background-color: black;
+}
+
+.menu {
+  min-width: 65px;
+  color: white;
+  font-size: 1.1em;
+  text-align: center;
+  padding: 17px;
+}
+.menu a{
+  text-decoration: none;
+  color: white;
+  font-size: 1.1em;
+}
+.menu a:hover{
+  text-decoration: none;
+  color: darkslategray;
+  font-size: 1.1em;
+}
+
+/* image */
+.image-container {
+  display: flex;
+  position: relative;
+  text-align: center;
+}
+
+.banner-image {
+  width: 100%;
+  opacity: 0.8;
+}
+
+.banner-tittle {
+  position: absolute;
+  top: 40%;
+  left: 35%;
+  font-size: 4em;
+  color: white;
+}
+
+.banner-subtittle {
+  position: absolute;
+  top: 50%;
+  left: 38%;
+  font-size: 1.4em;
+  color: white;
+}
+
+/* skill */
+
+.skills-heading {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100px;
+  background-color: black;
+  color: white;
+  font-size: 2em;
+}
+.skill-tittle {
+  text-align: center;
+  margin-top: 30px;
+}
+.skills-container {
+  display: flex;
+  flex-direction: row;
+  margin-left: auto;
+  justify-content: center;
+  width: 100%;
+  height: 250px;
+  margin-top: 50px;
+}
+.skills {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 40px;
+}
+#image {
+  width: 150px;
+  height: 150px;
+  margin-right: 100px;
+  margin-left: 100px;
+}
+.tittle {
+  font-weight: bold;
+  font-size: 1em;
+  text-align: center;
+}
+
+/* Portfolio */
+.portfolio-header {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  justify-content: center;
+  margin-top: 10px;
+}
+.portfolio-tittle {
+  font-size: 2em;
+  font-weight: bold;
+}
+.line-break {
+  width: 50%;
+  margin-left: 300px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-style: dashed;
+}
+.portfolio-container {
+  display: flex;
+  width: 100%;
+  margin-left: 75px;
+  margin-top: 50px;
+}
+#portfolio-name {
+  font-size: 2em;
+  width: 100%;
+}
+#portfolio-name a {
+  text-decoration: none;
+  color: black;
+}
+#portfolio-name a:hover {
+  color: green;
+}
+#portfolio-disc {
+  font-size: 1em;
+  width: 70%;
+  margin-right: 20px;
+  color: grey;
+}
+
+/* testimonials */
+.testimonial-header {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  justify-content: center;
+  margin-top: 10px;
+}
+.testimonial-tittle {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+#testimonial-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+}
+.testimonial-name {
+  font-size: 1.5em;
+  text-align: center;
+}
+.testimonial-deg {
+  font-size: 1.1em;
+  text-align: center;
+  color: gray;
+  margin-bottom: 10px;
+}
+.testimonial-msg {
+  font-size: 1em;
+  text-align: center;
+  color: darkslategray;
+  margin-bottom: 30px;
+}
+/* footer */
+.footer {
+  text-align: center;
+  font-size: 1em;
+  width: 100%;
+  height: 50px;
+  background-color: black;
+  color: white;
+  padding-top: 15px;
+}
